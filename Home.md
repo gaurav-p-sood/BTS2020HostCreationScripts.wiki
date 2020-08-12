@@ -1,4 +1,4 @@
-Welcome to the BTS2020HostScrips wiki!
+Welcome to the BTS2020HostCreationScripts wiki!
 
 Contains Host Creation Script for BTS 2020
 
